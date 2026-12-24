@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ctlweb
+    runtime: node
+    rootDir: "web"
+    buildCommand: echo a69-ctlweb
