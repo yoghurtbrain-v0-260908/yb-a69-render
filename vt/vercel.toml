@@ -1,0 +1,3 @@
+[services.a69walk]
+root = "../../yb-a69-pub/contents/web"
+framework = "nextjs"
