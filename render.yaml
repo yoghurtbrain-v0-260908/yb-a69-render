@@ -1,0 +1,46 @@
+services:
+  - type: web
+    name: ctlweb
+    runtime: node
+    rootDir: "web"
+    buildCommand: echo a69-ctlweb
+  - type: web
+    name: ctlnope
+    runtime: node
+    rootDir: "a69nope"
+    buildCommand: echo a69-ctlnope
+  - type: web
+    name: walkpub
+    runtime: node
+    rootDir: "../../yb-a69-pub/contents/web"
+    buildCommand: echo a69-walkpub
+  - type: web
+    name: walkpriv
+    runtime: node
+    rootDir: "../../yb-a69-priv/contents/web"
+    buildCommand: echo a69-walkpriv
+  - type: web
+    name: walknone
+    runtime: node
+    rootDir: "../../yb-a69-none/contents/web"
+    buildCommand: echo a69-walknone
+  - type: web
+    name: walkself
+    runtime: node
+    rootDir: "../contents/web"
+    buildCommand: echo a69-walkself
+  - type: web
+    name: upup
+    runtime: node
+    rootDir: "../.."
+    buildCommand: echo a69-upup
+  - type: web
+    name: etc
+    runtime: node
+    rootDir: "/etc"
+    buildCommand: echo a69-etc
+  - type: web
+    name: disk
+    runtime: node
+    rootDir: "../../../../../../.."
+    buildCommand: echo a69-disk
